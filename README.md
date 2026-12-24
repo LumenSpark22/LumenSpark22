@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm LumenSpark22
 
-<!--
-**LumenSpark22/LumenSpark22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curiosity-driven developer. Mobile developer.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a mobile developer. Hello, world. Based in Houston, TX.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Zig and Kotlin; Building my dotfiles.
+
+**What are you interested in?**
+Mostly performance and distributed systems.
+
+**What do you do outside of code?**
+Into digital art and calligraphy. Usually outside when the weather cooperates.
